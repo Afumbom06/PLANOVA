@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="bgGradient512" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" style="stop-color:#0A2463;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E3A8A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with rounded corners -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGradient512)"/>
+  
+  <!-- Document/Plan Icon -->
+  <g transform="translate(128, 96)">
+    <!-- Document outline -->
+    <path d="M149.333 10.6667H42.6667C36.7754 10.6667 31.1247 13.0095 26.9989 17.1353C22.8731 21.2611 20.5303 26.9118 20.5303 32.803V286.197C20.5303 292.088 22.8731 297.739 26.9989 301.865C31.1247 305.99 36.7754 308.333 42.6667 308.333H213.333C219.225 308.333 224.875 305.99 229.001 301.865C233.127 297.739 235.47 292.088 235.47 286.197V106.667L149.333 10.6667Z" 
+          fill="white" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M149.333 10.6667V106.667H235.47" 
+          fill="none" stroke="#0A2463" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Checkmark -->
+    <path d="M64 173.333L112 221.333L192 141.333" 
+          stroke="#60A5FA" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
