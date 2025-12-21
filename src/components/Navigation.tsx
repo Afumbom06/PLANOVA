@@ -14,8 +14,8 @@ import {
 import { getCurrentUser, syncCurrentUserData } from './utils/userSync';
 
 interface NavigationProps {
-  currentView: string;
-  onViewChange: (view: any) => void;
+  currentView: any;
+  onViewChange: (view: any) => any;
   onLogout: () => void;
   theme: 'light' | 'dark';
   onToggleTheme: () => void;

@@ -361,7 +361,7 @@ export function MainApp({ onLogout, theme, onToggleTheme }: MainAppProps) {
       {/* Desktop Navigation */}
       <Navigation
         currentView={currentView}
-        onViewChange={setCurrentView}
+        onViewChange={(view: any) => setCurrentView(view)}
         onLogout={onLogout}
         theme={theme}
         onToggleTheme={onToggleTheme}
@@ -372,7 +372,7 @@ export function MainApp({ onLogout, theme, onToggleTheme }: MainAppProps) {
       {/* Mobile Bottom Navigation */}
       <MobileBottomNav
         currentView={currentView}
-        onViewChange={setCurrentView}
+        onViewChange={(view: any) => setCurrentView(view)}
         currentUser={currentUser}
       />
 
@@ -382,7 +382,7 @@ export function MainApp({ onLogout, theme, onToggleTheme }: MainAppProps) {
             <Dashboard 
               tasks={tasks}
               onTaskClick={handleEditTask}
-              onViewChange={setCurrentView}
+              onViewChange={(view: any) => setCurrentView(view)}
             />
           )}
           {currentView === 'tasks' && (
@@ -453,7 +453,7 @@ export function MainApp({ onLogout, theme, onToggleTheme }: MainAppProps) {
         onClose={handleCloseTaskModal}
         onSave={(task) => {
           if (editingTask) {
-            handleUpdateTask({ ...task, id: editingTask.id, createdAt: editingTask.createdAt });
+            handleUpdateTask({ ...task, id: editingTask.id, createdAt: editingTask.createdAt, createdBy: editingTask.createdBy });
           } else {
             handleAddTask(task);
           }

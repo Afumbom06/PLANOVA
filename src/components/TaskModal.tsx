@@ -24,7 +24,7 @@ import { toast } from 'sonner';
 interface TaskModalProps {
   isOpen: boolean;
   onClose: () => void;
-  onSave: (task: Omit<Task, 'id' | 'createdAt'>) => void;
+  onSave: (task: Omit<Task, 'id' | 'createdAt' | 'createdBy'>) => void;
   task?: Task;
 }
 
@@ -157,12 +157,11 @@ export function TaskModal({ isOpen, onClose, onSave, task }: TaskModalProps) {
             <Input
               id="title"
               value={title}
-              onChange={(e) => setTitle(e.target.value)}
+              onChange={(e: React.ChangeEvent<HTMLInputElement>) => setTitle(e.target.value)}
               placeholder="Enter task title"
               required
             />
           </div>
-
           {/* Description */}
           <div className="space-y-2">
             <Label htmlFor="description">Description</Label>
@@ -242,7 +241,7 @@ export function TaskModal({ isOpen, onClose, onSave, task }: TaskModalProps) {
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-2">
                 <Label>Team</Label>
-                <Select value={teamId || 'none'} onValueChange={(val) => setTeamId(val === 'none' ? '' : val)}>
+                <Select value={teamId || 'none'} onValueChange={(val: string) => setTeamId(val === 'none' ? '' : val)}>
                   <SelectTrigger>
                     <SelectValue placeholder="Select team (optional)" />
                   </SelectTrigger>
@@ -259,7 +258,7 @@ export function TaskModal({ isOpen, onClose, onSave, task }: TaskModalProps) {
 
               <div className="space-y-2">
                 <Label>Assign To</Label>
-                <Select value={assignedTo || 'none'} onValueChange={(val) => setAssignedTo(val === 'none' ? '' : val)}>
+                <Select value={assignedTo || 'none'} onValueChange={(val: string) => setAssignedTo(val === 'none' ? '' : val)}>
                   <SelectTrigger>
                     <SelectValue placeholder="Assign to (optional)" />
                   </SelectTrigger>

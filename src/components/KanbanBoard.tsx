@@ -221,7 +221,7 @@ export function KanbanBoard({ tasks, onUpdateTask, onEditTask, onDeleteTask }: K
 
               {/* Tag Filter */}
               {allTags.length > 0 && (
-                <Select value={selectedTag || 'all'} onValueChange={(value) => setSelectedTag(value === 'all' ? null : value)}>
+                <Select value={selectedTag || 'all'} onValueChange={(value: string) => setSelectedTag(value === 'all' ? null : value)}>
                   <SelectTrigger className="w-full lg:w-48">
                     <SelectValue placeholder="Filter by tag" />
                   </SelectTrigger>
@@ -237,7 +237,7 @@ export function KanbanBoard({ tasks, onUpdateTask, onEditTask, onDeleteTask }: K
               )}
 
               {/* Priority Filter */}
-              <Select value={selectedPriority || 'all'} onValueChange={(value) => setSelectedPriority(value === 'all' ? null : value)}>
+              <Select value={selectedPriority || 'all'} onValueChange={(value: string) => setSelectedPriority(value === 'all' ? null : value)}>
                 <SelectTrigger className="w-full lg:w-48">
                   <SelectValue placeholder="Filter by priority" />
                 </SelectTrigger>
@@ -335,7 +335,7 @@ export function KanbanBoard({ tasks, onUpdateTask, onEditTask, onDeleteTask }: K
                       ? `${column.bgColor} ${column.borderColor} border-2 border-dashed` 
                       : 'bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-800'
                   }`}
-                  onDragOver={(e) => handleDragOver(e, column.id)}
+                  onDragOver={(e: React.DragEvent) => handleDragOver(e, column.id)}
                   onDragLeave={handleDragLeave}
                   onDrop={() => handleDrop(column.id)}
                 >
@@ -528,7 +528,7 @@ export function KanbanBoard({ tasks, onUpdateTask, onEditTask, onDeleteTask }: K
                                         variant="ghost"
                                         size="icon"
                                         className="h-7 w-7"
-                                        onClick={(e) => {
+                                        onClick={(e: any) => {
                                           e.stopPropagation();
                                           onEditTask(task);
                                         }}
@@ -539,7 +539,7 @@ export function KanbanBoard({ tasks, onUpdateTask, onEditTask, onDeleteTask }: K
                                         variant="ghost"
                                         size="icon"
                                         className="h-7 w-7 text-red-600 hover:text-red-700 hover:bg-red-50"
-                                        onClick={(e) => {
+                                        onClick={(e: any) => {
                                           e.stopPropagation();
                                           handleDeleteTask(task);
                                         }}

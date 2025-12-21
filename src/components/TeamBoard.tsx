@@ -418,7 +418,7 @@ export function TeamBoard({ currentUser, tasks, onEditTask, onUpdateTask }: Team
               {/* Filter */}
               <div>
                 <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">Filter Tasks</p>
-                <Select value={filterAssignee || 'all'} onValueChange={(value) => setFilterAssignee(value === 'all' ? null : value)}>
+                <Select value={filterAssignee || 'all'} onValueChange={(value: string) => setFilterAssignee(value === 'all' ? null : value)}>
                   <SelectTrigger>
                     <Filter className="w-4 h-4 mr-2" />
                     <SelectValue placeholder="All Tasks" />
@@ -490,7 +490,7 @@ export function TeamBoard({ currentUser, tasks, onEditTask, onUpdateTask }: Team
                         ? `${column.bgColor} ${column.borderColor} border-2 border-dashed` 
                         : 'bg-gray-50 dark:bg-gray-900/50 border-gray-200 dark:border-gray-800'
                     }`}
-                    onDragOver={(e) => handleDragOver(e, column.id)}
+                    onDragOver={(e: React.DragEvent<HTMLDivElement>) => handleDragOver(e, column.id)}
                     onDragLeave={handleDragLeave}
                     onDrop={() => handleDrop(column.id)}
                   >
