@@ -8,7 +8,7 @@ import {
   Layers, GitBranch, Award, ChevronRight, Play
 } from 'lucide-react';
 import { PlanovaLogo } from './PlanovaLogo';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { useState } from 'react';
 
 interface LandingPageProps {

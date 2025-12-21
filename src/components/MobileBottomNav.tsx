@@ -1,5 +1,5 @@
 import { Home, ListTodo, Calendar, Settings, BarChart3, Users } from 'lucide-react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import type { User } from './types';
 
 interface MobileBottomNavProps {

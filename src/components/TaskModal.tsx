@@ -19,7 +19,7 @@ import {
 import { Badge } from './ui/badge';
 import { X, Plus, Trash2, CheckCircle2, Circle } from 'lucide-react';
 import type { Task, Subtask, User, Team } from './types';
-import { toast } from 'sonner@2.0.3';
+import { toast } from 'sonner';
 
 interface TaskModalProps {
   isOpen: boolean;

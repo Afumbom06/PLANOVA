@@ -22,7 +22,7 @@ import {
   SelectValue,
 } from './ui/select';
 import { Avatar, AvatarFallback } from './ui/avatar';
-import { toast } from 'sonner@2.0.3';
+import { toast } from 'sonner';
 
 interface TeamManagementProps {
   currentUser: User;

@@ -7,7 +7,7 @@ import {
   ArrowRight, ArrowLeft, Target, Award,
   TrendingUp, Shield, Globe, Rocket
 } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { PlanovaLogo } from './PlanovaLogo';
 
 interface OnboardingScreensProps {

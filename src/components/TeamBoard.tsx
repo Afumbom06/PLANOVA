@@ -28,8 +28,8 @@ import {
   LayoutGrid
 } from 'lucide-react';
 import type { Task, User, Team, Comment, ActivityLog, Project } from './types';
-import { toast } from 'sonner@2.0.3';
-import { motion, AnimatePresence } from 'motion/react';
+import { toast } from 'sonner';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { Popover, PopoverContent, PopoverTrigger } from './ui/popover';
 import { Separator } from './ui/separator';

@@ -15,7 +15,7 @@ import {
   AlertCircle, Globe, Calendar, MessageSquare, Eye, EyeOff,
   Sun, Moon, Zap, TrendingUp, Award, Shield, Settings, CheckCircle2
 } from 'lucide-react';
-import { toast } from 'sonner@2.0.3';
+import { toast } from 'sonner';
 import { getCurrentUserId, getCurrentUser, updateUserData, syncCurrentUserData } from './utils/userSync';
 import {
   Select,
@@ -34,7 +34,7 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
 } from './ui/alert-dialog';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 
 interface UserProfileProps {
   theme: 'light' | 'dark';

@@ -18,8 +18,8 @@ import {
   Tag as TagIcon
 } from 'lucide-react';
 import type { Task } from './types';
-import { toast } from 'sonner@2.0.3';
-import { motion, AnimatePresence } from 'motion/react';
+import { toast } from 'sonner';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Textarea } from './ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { ScrollArea } from './ui/scroll-area';

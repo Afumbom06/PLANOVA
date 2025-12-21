@@ -35,8 +35,8 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from './ui/dropdown-menu';
-import { toast } from 'sonner@2.0.3';
-import { motion, AnimatePresence } from 'motion/react';
+import { toast } from 'sonner';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Separator } from './ui/separator';
 import { ScrollArea } from './ui/scroll-area';
 

@@ -10,8 +10,8 @@ import {
   Sun, Moon, Palette, Type, Image as ImageIcon, Check,
   RotateCcw, Sparkles, Zap, Eye, Settings
 } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
-import { toast } from 'sonner@2.0.3';
+import { motion, AnimatePresence } from 'framer-motion';
+import { toast } from 'sonner';
 
 interface ThemePersonalizationProps {
   theme: 'light' | 'dark';
